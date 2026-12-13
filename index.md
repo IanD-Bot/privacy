@@ -10,6 +10,7 @@ title: Privacy policies
 - [Classic Explorer](classic-explorer)
 - [Classic Music Maker](classic-music-maker)
 - [Classic Chippy](classic-chippy)
+- [Classic Taskbar Groups](classic-taskbar-groups)
 - [Chronos Scroll](chronos-scroll)
 - [Card Game Maker](card-game-maker)
 - [The U in Web](the-u-in-web)
